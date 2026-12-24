@@ -1,0 +1,18 @@
+﻿Summary,Issue Type,Component,Description
+"Register, login and logout",Story,auth,Requirements: FR-08 FR-09. Folder: pitwall/auth
+Admin page password,Story,admin,Requirements: NFR-02. Folder: pitwall/admin
+"Manage teams (add, update, delete)",Story,admin,Requirements: FR-01. Folder: pitwall/admin
+Manage drivers,Story,admin,Requirements: FR-02. Folder: pitwall/admin
+Manage circuits,Story,admin,Requirements: FR-03. Folder: pitwall/admin
+Manage races,Story,admin,Requirements: FR-04. Folder: pitwall/admin
+Manage ticket inventory,Story,admin,Requirements: FR-05. Folder: pitwall/admin
+Record race results,Story,admin,Requirements: FR-06. Folder: pitwall/admin
+Search bookings and confirm payment,Story,admin,Requirements: FR-17 FR-18. Folder: pitwall/admin
+Calculate points and show standings,Story,results,Requirements: FR-07 FR-12. Folder: pitwall/results
+View race results,Story,results,Requirements: FR-11. Folder: pitwall/results
+"Next race, calendar, drivers and teams pages",Story,season,Requirements: FR-10 FR-11. Folder: pitwall/season
+Fan guide / help page,Story,season,Requirements: FR-16. Folder: pitwall/season
+Book tickets,Story,bookings,Requirements: FR-13. Folder: pitwall/bookings
+View and cancel my bookings,Story,bookings,Requirements: FR-14 FR-15. Folder: pitwall/bookings
+Database schema and seed data,Story,database,Requirements: NFR-03 NFR-05. Folder: pitwall/database
+"Layout, styles and images",Story,ui,Requirements: NFR-04 NFR-07. Folder: pitwall/ui
